@@ -61,8 +61,8 @@ export const siteConfig = {
   team: [
     {
       name: "Divyansh Gupta",
-      role: "Generative AI & Platform Engineering",
-      bio: "Three years building production AI — voice agents, multi-agent reasoning systems, and the self-hosted cloud infrastructure that runs them. Leads the studio's AI and platform work end to end.",
+      role: "Co-founder, AI & Platform Engineering",
+      bio: "Co-founder at GreedUp and part-time Machine Learning Engineer at Shipd by Datacurve (YC W24) since March 2026. Leads the studio's generative AI and platform work, bringing hands-on model evaluation and voice-agent engineering experience.",
       initials: "DG",
       photo: {
         src: "/team/divyansh-gupta.jpg",
@@ -72,11 +72,14 @@ export const siteConfig = {
         { label: "LinkedIn", href: "https://www.linkedin.com/in/divyansh-gupta-b4396a207/" },
       ],
       proofBullets: [
-        "Hostly — production cloud hosting platform",
+        "Shipd — 500+ ML, computer vision, NLP, and data science challenges",
+        "30+ Gold awards and 70+ medals on Shipd",
+        "Alrium — co-built Angela, a voice and chat sales agent with HubSpot integration",
         "AuraSpeak — real-time voice agent shipped to live demo",
         "LLM Council — multi-agent reasoning system with safety pipeline",
       ],
       sourceLinks: [
+        { label: "Experience on LinkedIn", href: "https://www.linkedin.com/in/divyansh-gupta-b4396a207/" },
         { label: "Hostly repo", href: "https://github.com/DIVYANSH-675/Hostly" },
         { label: "LLM Council repo", href: "https://github.com/DIVYANSH-675/LLM-Council" },
       ],
