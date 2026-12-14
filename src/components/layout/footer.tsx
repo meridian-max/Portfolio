@@ -64,7 +64,7 @@ export function Footer() {
             </div>
           </div>
 
-          <div data-animate="panel" className="grid gap-8 sm:grid-cols-2">
+          <div data-animate="panel">
             <div>
               <h3 className="section-kicker">Navigate</h3>
               <nav className="mt-5 flex flex-col gap-3 text-sm">
@@ -78,34 +78,6 @@ export function Footer() {
                   </Link>
                 ))}
               </nav>
-            </div>
-
-            <div>
-              <h3 className="section-kicker">Team</h3>
-              <div className="mt-5 grid gap-4">
-                {siteConfig.team.map((member) => (
-                  <div key={member.name}>
-                    <p className="text-sm font-black text-foreground">{member.name}</p>
-                    <p className="mt-0.5 text-xs text-muted-foreground">{member.role}</p>
-                    <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted-foreground">
-                      {member.links.map((link) => {
-                        const isMailto = link.href.startsWith("mailto:");
-                        return (
-                          <a
-                            key={link.href}
-                            href={link.href}
-                            target={isMailto ? undefined : "_blank"}
-                            rel={isMailto ? undefined : "noreferrer"}
-                            className="link-slide w-fit"
-                          >
-                            {link.label}
-                          </a>
-                        );
-                      })}
-                    </div>
-                  </div>
-                ))}
-              </div>
             </div>
           </div>
         </div>
