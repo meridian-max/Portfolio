@@ -8,7 +8,6 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import {
   Card,
-  CardContent,
   CardDescription,
   CardHeader,
   CardTitle,
@@ -384,70 +383,6 @@ export function HomePage({ latestPosts = [] }: { latestPosts?: LatestPost[] }) {
               </li>
             ))}
           </ol>
-        </div>
-      </section>
-
-      <section className="studio-section">
-        <div className="container py-20">
-          <SectionHeader
-            kicker="Team"
-            title="A small team, one delivery rhythm."
-            subtitle="You work directly with the people designing the system and writing the code."
-          />
-          <div className="mt-12 grid gap-5 lg:grid-cols-3">
-            {siteConfig.team.map((member) => (
-              <Card key={member.name} data-animate="card" className="flex h-full flex-col">
-                <CardHeader className="gap-5">
-                  {member.photo ? (
-                    <div className="relative size-20 overflow-hidden rounded-2xl border-2 border-border bg-background shadow-[7px_7px_0_rgba(16,16,16,0.18)]">
-                      <Image
-                        src={member.photo.src}
-                        alt={member.photo.alt}
-                        fill
-                        sizes="80px"
-                        className="object-cover"
-                      />
-                    </div>
-                  ) : (
-                    <div className="flex size-16 items-center justify-center rounded-2xl border-2 border-border bg-secondary font-black">
-                      {member.initials}
-                    </div>
-                  )}
-                  <div>
-                    <CardTitle className="text-xl uppercase">{member.name}</CardTitle>
-                    <CardDescription>{member.role}</CardDescription>
-                  </div>
-                </CardHeader>
-                <CardContent className="flex flex-1 flex-col gap-5">
-                  <p className="text-sm leading-6 text-muted-foreground">{member.bio}</p>
-                  <ul className="flex flex-col gap-2">
-                    {member.proofBullets.map((bullet) => (
-                      <li key={bullet} className="flex gap-3 text-sm leading-6 text-muted-foreground">
-                        <CheckCircle2 className="mt-1 size-4 flex-none text-[hsl(var(--luxury))]" aria-hidden="true" />
-                        <span>{bullet}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <div className="mt-auto flex flex-wrap gap-2">
-                    {member.links.map((link) => {
-                      const isMailto = link.href.startsWith("mailto:");
-                      return (
-                        <Button key={link.href} asChild size="sm" variant="outline">
-                          <a
-                            href={link.href}
-                            target={isMailto ? undefined : "_blank"}
-                            rel={isMailto ? undefined : "noreferrer"}
-                          >
-                            {link.label}
-                          </a>
-                        </Button>
-                      );
-                    })}
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
         </div>
       </section>
 
