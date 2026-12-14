@@ -133,7 +133,7 @@ export default function ContactPage() {
                   rel="noreferrer"
                 >
                   <Mail data-icon="inline-start" />
-                  Email {siteConfig.primaryContactName}
+                  Email Greedup Team
                 </a>
               </Button>
               <p className="text-sm leading-6 text-muted-foreground">
