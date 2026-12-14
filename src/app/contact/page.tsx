@@ -1,7 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import { ExternalLink, Mail, Send } from "lucide-react";
+import { Mail, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -140,41 +140,6 @@ export default function ContactPage() {
                 Use this for scope, urgency, tech constraints, stack questions, or whether the
                 engagement should be a website, SaaS product, AI flow, automation pass, or platform build.
               </p>
-            </CardContent>
-          </Card>
-
-          <Card data-animate="card">
-            <CardHeader>
-              <CardTitle>Team</CardTitle>
-              <CardDescription>
-                The small team you will work with directly.
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="flex flex-col gap-4">
-              {siteConfig.team.map((member) => (
-                <div key={member.name}>
-                  <p className="text-sm font-black text-foreground">{member.name}</p>
-                  <div className="mt-2 flex flex-wrap gap-3">
-                    {member.links.map((link) => {
-                      const isMailto = link.href.startsWith("mailto:");
-                      return (
-                        <a
-                          key={link.href}
-                          href={link.href}
-                          target={isMailto ? undefined : "_blank"}
-                          rel={isMailto ? undefined : "noreferrer"}
-                          className="inline-flex items-center gap-2 text-sm text-muted-foreground underline underline-offset-4"
-                        >
-                          {link.label}
-                          {!isMailto ? (
-                            <ExternalLink className="size-3" aria-hidden="true" />
-                          ) : null}
-                        </a>
-                      );
-                    })}
-                  </div>
-                </div>
-              ))}
             </CardContent>
           </Card>
         </div>
